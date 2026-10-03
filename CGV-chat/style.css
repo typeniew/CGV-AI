@@ -778,3 +778,40 @@ a {
     height: 54px;
   }
 }
+
+/* Chat: chữ xuống dòng, đang gõ, chip phim gợi ý */
+.chat-text {
+  white-space: pre-wrap;
+}
+
+.chat-message.typing {
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.chat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.chat-chip {
+  border: 1px solid rgba(89, 168, 255, 0.4);
+  background: rgba(89, 168, 255, 0.12);
+  color: #cfe4ff;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.chat-chip:hover {
+  background: rgba(89, 168, 255, 0.28);
+}
+
+
+.meta-tail {
+  display: contents;
+}
