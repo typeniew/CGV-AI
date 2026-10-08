@@ -16,6 +16,7 @@ const translations = {
       "Rạp CGV Việt Nam - thông tin rạp và phim đang được cập nhật trong hệ thống demo phim.",
     ask_ai: "Hỏi AI",
   },
+
   en: {
     trending_now: "TRENDING NOW",
     film: "Film",
@@ -36,6 +37,7 @@ const translations = {
 };
 
 const movieImageBase = "./images";
+
 const movieImageFiles = {
   "better-call-saul": "better-call-saul.png",
   "breaking-bad": "breaking-bad.png",
@@ -53,6 +55,11 @@ function buildMovieAsset(filename) {
   return `${movieImageBase}/${movieImageFiles[filename]}`;
 }
 
+
+/* =========================================================
+   MOVIE DATA
+   ========================================================= */
+
 const movies = [
   {
     id: 1,
@@ -69,8 +76,15 @@ const movies = [
     poster: buildMovieAsset("fury"),
     background: buildMovieAsset("fury"),
     label: "Trending",
-    aliases: ["fury", "tank", "tanks", "war movie", "battle tank"],
+    aliases: [
+      "fury",
+      "tank",
+      "tanks",
+      "war movie",
+      "battle tank",
+    ],
   },
+
   {
     id: 2,
     title: "Breaking Bad",
@@ -88,8 +102,16 @@ const movies = [
     poster: buildMovieAsset("breaking-bad"),
     background: buildMovieAsset("breaking-bad"),
     label: "Top Rated",
-    aliases: ["breaking bad", "bad", "walter white", "heisenberg", "meth", "chemistry"],
+    aliases: [
+      "breaking bad",
+      "bad",
+      "walter white",
+      "heisenberg",
+      "meth",
+      "chemistry",
+    ],
   },
+
   {
     id: 3,
     title: "Better Call Saul",
@@ -107,8 +129,14 @@ const movies = [
     poster: buildMovieAsset("better-call-saul"),
     background: buildMovieAsset("better-call-saul"),
     label: "Critics Choice",
-    aliases: ["better call saul", "saul", "lawyer", "criminal defense"],
+    aliases: [
+      "better call saul",
+      "saul",
+      "lawyer",
+      "criminal defense",
+    ],
   },
+
   {
     id: 4,
     title: "Dexter",
@@ -126,8 +154,14 @@ const movies = [
     poster: buildMovieAsset("dexter"),
     background: buildMovieAsset("dexter"),
     label: "Popular",
-    aliases: ["dexter", "killer", "blood spatter", "dark secret"],
+    aliases: [
+      "dexter",
+      "killer",
+      "blood spatter",
+      "dark secret",
+    ],
   },
+
   {
     id: 5,
     title: "The Shawshank Redemption",
@@ -143,8 +177,14 @@ const movies = [
     poster: buildMovieAsset("shawshank-redemption"),
     background: buildMovieAsset("shawshank-redemption"),
     label: "Classic",
-    aliases: ["shawshank", "shawshank redemption", "prison", "hope"],
+    aliases: [
+      "shawshank",
+      "shawshank redemption",
+      "prison",
+      "hope",
+    ],
   },
+
   {
     id: 6,
     title: "The Dark Knight",
@@ -160,8 +200,14 @@ const movies = [
     poster: buildMovieAsset("dark-knight"),
     background: buildMovieAsset("dark-knight"),
     label: "Action",
-    aliases: ["dark knight", "batman", "joker", "gotham"],
+    aliases: [
+      "dark knight",
+      "batman",
+      "joker",
+      "gotham",
+    ],
   },
+
   {
     id: 7,
     title: "Inception",
@@ -171,14 +217,24 @@ const movies = [
     kind: "movie",
     genres: ["Sci-Fi", "Action", "Thriller"],
     director: "Christopher Nolan",
-    cast: ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"],
+    cast: [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page",
+    ],
     summary:
       "A thief who steals ideas from dreams is tasked with planting one in the mind of a CEO.",
     poster: buildMovieAsset("inception"),
     background: buildMovieAsset("inception"),
     label: "Mind-bending",
-    aliases: ["inception", "dream", "dreams", "lucid"],
+    aliases: [
+      "inception",
+      "dream",
+      "dreams",
+      "lucid",
+    ],
   },
+
   {
     id: 8,
     title: "Interstellar",
@@ -188,14 +244,24 @@ const movies = [
     kind: "movie",
     genres: ["Sci-Fi", "Adventure", "Drama"],
     director: "Christopher Nolan",
-    cast: ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
+    cast: [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain",
+    ],
     summary:
       "A team of explorers travel through a wormhole to save humanity from extinction.",
     poster: buildMovieAsset("interstellar"),
     background: buildMovieAsset("interstellar"),
     label: "Epic",
-    aliases: ["interstellar", "space", "wormhole", "galaxy"],
+    aliases: [
+      "interstellar",
+      "space",
+      "wormhole",
+      "galaxy",
+    ],
   },
+
   {
     id: 9,
     title: "Parasite",
@@ -205,14 +271,24 @@ const movies = [
     kind: "movie",
     genres: ["Thriller", "Drama", "Mystery"],
     director: "Bong Joon-ho",
-    cast: ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
+    cast: [
+      "Song Kang-ho",
+      "Lee Sun-kyun",
+      "Cho Yeo-jeong",
+    ],
     summary:
       "A poor family infiltrates the life of a wealthy household, triggering a tense and shocking chain of events.",
     poster: buildMovieAsset("parasite"),
     background: buildMovieAsset("parasite"),
     label: "Award Winner",
-    aliases: ["parasite", "rich family", "class struggle", "poverty"],
+    aliases: [
+      "parasite",
+      "rich family",
+      "class struggle",
+      "poverty",
+    ],
   },
+
   {
     id: 10,
     title: "Whiplash",
@@ -222,13 +298,22 @@ const movies = [
     kind: "movie",
     genres: ["Drama", "Music"],
     director: "Damien Chazelle",
-    cast: ["Miles Teller", "J.K. Simmons", "Melissa Benoist"],
+    cast: [
+      "Miles Teller",
+      "J.K. Simmons",
+      "Melissa Benoist",
+    ],
     summary:
       "A young drummer pursues greatness under a brutal, obsessive mentor who demands perfection.",
     poster: buildMovieAsset("whiplash"),
     background: buildMovieAsset("whiplash"),
     label: "Music",
-    aliases: ["whiplash", "drummer", "music", "perfection"],
+    aliases: [
+      "whiplash",
+      "drummer",
+      "music",
+      "perfection",
+    ],
   },
 ];
 
@@ -243,11 +328,26 @@ function normalizeText(value) {
 function detectMovieFromQuery(question) {
   const query = normalizeText(question);
 
-  if (!query) return null;
+  if (!query) {
+    return null;
+  }
 
   for (const movie of movies) {
-    const combined = [movie.title, ...(movie.aliases || [])];
-    if (combined.some((keyword) => normalizeText(keyword).includes(query) || query.includes(normalizeText(keyword)))) {
+    const combined = [
+      movie.title,
+      ...(movie.aliases || []),
+    ];
+
+    if (
+      combined.some((keyword) => {
+        const normalizedKeyword = normalizeText(keyword);
+
+        return (
+          normalizedKeyword.includes(query) ||
+          query.includes(normalizedKeyword)
+        );
+      })
+    ) {
       return movie;
     }
   }
@@ -255,49 +355,90 @@ function detectMovieFromQuery(question) {
   return null;
 }
 
+
 let currentLang = "vi";
 let currentIndex = 0;
 let conversationMovieId = movies[0].id;
+
 const conversationHistory = [];
+
+const PROFILE_KEY = "cinemaAiProfile";
+
+function loadProfile() {
+  try {
+    const data = JSON.parse(localStorage.getItem(PROFILE_KEY));
+    return Array.isArray(data) ? data : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveProfile(newNotes) {
+  if (!newNotes || !newNotes.length) return;
+  const merged = [...new Set([...loadProfile(), ...newNotes])].slice(-12);
+  try {
+    localStorage.setItem(PROFILE_KEY, JSON.stringify(merged));
+  } catch (e) {}
+}
+
+function selectMovieById(id) {
+  const index = movies.findIndex((item) => item.id === id);
+  if (index < 0) return;
+  currentIndex = index;
+  conversationMovieId = id;
+  renderFeaturedMovie();
+  renderMovieGrid();
+}
 
 const heroPoster = document.getElementById("heroPoster");
 const featuredTitle = document.getElementById("featured-title");
 const featuredRating = document.getElementById("featured-rating");
 const featuredYear = document.getElementById("featured-year");
 const featuredSummary = document.getElementById("featured-summary");
+
 const movieGrid = document.getElementById("movieGrid");
+
 const modal = document.getElementById("movieModal");
+
 const openChatBtn = document.getElementById("openChat");
 const chatMini = document.getElementById("chatMini");
 const closeChatBtn = document.getElementById("closeChat");
+
 const sendChatBtn = document.getElementById("sendChat");
 const chatInput = document.getElementById("chatInput");
 const chatBody = document.getElementById("chatBody");
+
 const modalTitle = document.getElementById("modalTitle");
 const modalScore = document.getElementById("modalScore");
 const modalMeta = document.getElementById("modalMeta");
 const modalSummary = document.getElementById("modalSummary");
 const modalTags = document.getElementById("modalTags");
 const modalPoster = document.getElementById("modalPoster");
+
 const modalClose = document.getElementById("modalClose");
 const modalBackdrop = document.getElementById("modalBackdrop");
+
 const moreInfoBtn = document.getElementById("moreInfoBtn");
 const askAboutMovieBtn = document.getElementById("askAboutMovie");
 
 function updateLanguageUI() {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.dataset.i18n;
+
     if (translations[currentLang][key]) {
       el.textContent = translations[currentLang][key];
     }
   });
 
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-    const key = el.dataset.i18nPlaceholder;
-    if (translations[currentLang][key]) {
-      el.placeholder = translations[currentLang][key];
-    }
-  });
+  document
+    .querySelectorAll("[data-i18n-placeholder]")
+    .forEach((el) => {
+      const key = el.dataset.i18nPlaceholder;
+
+      if (translations[currentLang][key]) {
+        el.placeholder = translations[currentLang][key];
+      }
+    });
 
   renderFeaturedMovie();
   renderMovieGrid();
@@ -309,39 +450,99 @@ function updateChatPlaceholder() {
   chatInput.placeholder = key;
 }
 
+const genreLabels = {
+  vi: {
+    War: "Chiến tranh",
+    Drama: "Chính kịch",
+    Action: "Hành động",
+    Crime: "Tội phạm",
+    Thriller: "Giật gân",
+    Legal: "Pháp lý",
+    Mystery: "Bí ẩn",
+    "Sci-Fi": "Khoa học viễn tưởng",
+    Adventure: "Phiêu lưu",
+    Music: "Âm nhạc",
+  },
+  en: {},
+};
+
+function genreLabel(genre) {
+  return genreLabels[currentLang]?.[genre] || genre;
+}
+
+function kindLabel(movie) {
+  if (currentLang === "en") {
+    return movie.kind === "series" ? "Series" : "Film";
+  }
+  return movie.kind === "series" ? "Phim bộ" : "Phim lẻ";
+}
+
 function renderFeaturedMovie() {
   const movie = movies[currentIndex];
-  if (!movie) return;
+
+  if (!movie) {
+    return;
+  }
 
   featuredTitle.textContent = movie.title;
   featuredRating.textContent = movie.rating.toFixed(1);
   featuredYear.textContent = movie.year;
   featuredSummary.textContent = movie.summary;
 
-  heroPoster.style.backgroundImage = `url('${movie.background}')`;
+  const tail = document.getElementById("featured-tail");
+  if (tail) {
+    tail.innerHTML = "";
+    [kindLabel(movie), ...movie.genres.map(genreLabel)].forEach((text) => {
+      const sep = document.createElement("span");
+      sep.className = "separator";
+      sep.textContent = "•";
+      const item = document.createElement("span");
+      item.textContent = text;
+      tail.append(sep, item);
+    });
+  }
+
+  heroPoster.style.backgroundImage =
+    `url('${movie.background}')`;
 }
 
 function renderMovieGrid() {
   movieGrid.innerHTML = "";
+
   movies.forEach((movie, index) => {
     const card = document.createElement("button");
+
     card.type = "button";
-    card.className = "movie-card" + (index === currentIndex ? " active" : "");
+    card.className =
+      "movie-card" +
+      (index === currentIndex ? " active" : "");
+
     card.setAttribute("data-index", index);
 
     card.innerHTML = `
-      <div class="poster" style="background-image: url('${movie.poster}')"></div>
+      <div
+        class="poster"
+        style="background-image: url('${movie.poster}')"
+      ></div>
+
       <div class="card-content">
         <div class="card-top">
-          <span class="rating-pill"><span class="star">★</span>${movie.rating.toFixed(1)}</span>
+          <span class="rating-pill">
+            <span class="star">★</span>
+            ${movie.rating.toFixed(1)}
+          </span>
         </div>
-        <div class="movie-name">${movie.title}</div>
+
+        <div class="movie-name">
+          ${movie.title}
+        </div>
       </div>
     `;
 
     card.addEventListener("click", () => {
       currentIndex = index;
       conversationMovieId = movie.id;
+
       renderFeaturedMovie();
       renderMovieGrid();
     });
@@ -351,24 +552,38 @@ function renderMovieGrid() {
 }
 
 function openMovieModal(movie) {
+  if (!movie) {
+    return;
+  }
+
   modalTitle.textContent = movie.title;
   modalScore.textContent = movie.rating.toFixed(1);
-  modalPoster.style.backgroundImage = `url('${movie.poster}')`;
+
+  modalPoster.style.backgroundImage =
+    `url('${movie.poster}')`;
 
   const metaParts = [
     movie.year,
-    movie.kind === "series" ? `${movie.seasons} seasons` : "Movie",
-    ...movie.genres
+    movie.kind === "series"
+      ? `${movie.seasons} ${currentLang === "en" ? "seasons" : "mùa"}`
+      : kindLabel(movie),
+    ...movie.genres.map(genreLabel),
   ];
-  modalMeta.innerHTML = metaParts.map((item) => `<span>${item}</span>`).join("");
+
+  modalMeta.innerHTML = metaParts
+    .map((item) => `<span>${item}</span>`)
+    .join("");
 
   modalSummary.textContent = movie.summary;
 
   modalTags.innerHTML = "";
+
   movie.genres.forEach((genre) => {
     const tag = document.createElement("span");
+
     tag.className = "tag";
-    tag.textContent = genre;
+    tag.textContent = genreLabel(genre);
+
     modalTags.appendChild(tag);
   });
 
@@ -380,49 +595,96 @@ function closeMovieModal() {
 }
 
 function setCurrentMovieByIndex(index) {
+  if (index < 0 || index >= movies.length) {
+    return;
+  }
+
   currentIndex = index;
   conversationMovieId = movies[index].id;
+
   renderFeaturedMovie();
   renderMovieGrid();
 }
+document
+  .querySelectorAll(".lang-btn")
+  .forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document
+        .querySelectorAll(".lang-btn")
+        .forEach((item) =>
+          item.classList.remove("active")
+        );
 
-document.querySelectorAll(".lang-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".lang-btn").forEach((item) => item.classList.remove("active"));
-    btn.classList.add("active");
-    currentLang = btn.dataset.lang;
-    updateLanguageUI();
+      btn.classList.add("active");
+
+      currentLang = btn.dataset.lang;
+
+      updateLanguageUI();
+    });
   });
-});
 
-document.querySelector(".slider-arrow.left").addEventListener("click", () => {
-  currentIndex = (currentIndex - 1 + movies.length) % movies.length;
-  conversationMovieId = movies[currentIndex].id;
-  renderFeaturedMovie();
-  renderMovieGrid();
-});
 
-document.querySelector(".slider-arrow.right").addEventListener("click", () => {
-  currentIndex = (currentIndex + 1) % movies.length;
-  conversationMovieId = movies[currentIndex].id;
-  renderFeaturedMovie();
-  renderMovieGrid();
-});
+document
+  .querySelector(".slider-arrow.left")
+  .addEventListener("click", () => {
+    currentIndex =
+      (currentIndex - 1 + movies.length) %
+      movies.length;
+
+    conversationMovieId =
+      movies[currentIndex].id;
+
+    renderFeaturedMovie();
+    renderMovieGrid();
+  });
+
+document
+  .querySelector(".slider-arrow.right")
+  .addEventListener("click", () => {
+    currentIndex =
+      (currentIndex + 1) %
+      movies.length;
+
+    conversationMovieId =
+      movies[currentIndex].id;
+
+    renderFeaturedMovie();
+    renderMovieGrid();
+  });
 
 moreInfoBtn.addEventListener("click", () => {
   openMovieModal(movies[currentIndex]);
 });
 
-modalClose.addEventListener("click", closeMovieModal);
-modalBackdrop.addEventListener("click", closeMovieModal);
+modalClose.addEventListener(
+  "click",
+  closeMovieModal
+);
+
+modalBackdrop.addEventListener(
+  "click",
+  closeMovieModal
+);
 
 askAboutMovieBtn.addEventListener("click", () => {
   const movie = movies[currentIndex];
+
+  if (!movie) {
+    return;
+  }
+
   conversationMovieId = movie.id;
+
   closeMovieModal();
   openChatMini();
+
   chatInput.focus();
-  chatInput.value = `Hãy giới thiệu phim ${movie.title}.`;
+
+  chatInput.value =
+    currentLang === "en"
+      ? `Tell me about the movie ${movie.title}.`
+      : `Hãy giới thiệu phim ${movie.title}.`;
+
   sendChatBtn.click();
 });
 
@@ -434,19 +696,60 @@ function closeChatMini() {
   chatMini.classList.remove("open");
 }
 
-openChatBtn.addEventListener("click", openChatMini);
-closeChatBtn.addEventListener("click", closeChatMini);
+openChatBtn.addEventListener(
+  "click",
+  openChatMini
+);
+
+closeChatBtn.addEventListener(
+  "click",
+  closeChatMini
+);
+
+
+/* =========================================================
+   CHAT MESSAGE
+   ========================================================= */
 
 function addMessage(text, type = "bot") {
   const msg = document.createElement("div");
   msg.className = `chat-message ${type}`;
-  msg.textContent = text;
+
+  const span = document.createElement("span");
+  span.className = "chat-text";
+  span.textContent = text;
+  msg.appendChild(span);
+
   chatBody.appendChild(msg);
   chatBody.scrollTop = chatBody.scrollHeight;
+  return msg;
 }
 
-function addAssistantMessage(text) {
-  addMessage(text, "bot");
+function addAssistantMessage(text, movieIds = []) {
+  const msg = addMessage(text, "bot");
+
+  if (movieIds.length) {
+    const chips = document.createElement("div");
+    chips.className = "chat-chips";
+
+    movieIds.forEach((id) => {
+      const movie = movies.find((item) => item.id === id);
+      if (!movie) return;
+
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "chat-chip";
+      chip.textContent = `${movie.title} ★${movie.rating.toFixed(1)}`;
+      chip.addEventListener("click", () => {
+        selectMovieById(id);
+        openMovieModal(movie);
+      });
+      chips.appendChild(chip);
+    });
+
+    msg.appendChild(chips);
+    chatBody.scrollTop = chatBody.scrollHeight;
+  }
 }
 
 async function askAi(question, movie, history) {
@@ -456,55 +759,90 @@ async function askAi(question, movie, history) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         question,
-        movie_title: movie.title,
+        movie_title: movie?.title || null,
         history: history.slice(-10),
+        profile: loadProfile(),
+        lang: currentLang,
       }),
     });
-    if (!response.ok) {
-      const result = await response.json().catch(() => ({}));
-      throw new Error(result.detail || "Chat request failed");
+
+    let result = {};
+    try {
+      result = await response.json();
+    } catch (jsonError) {
+      console.error("Không thể đọc JSON từ backend:", jsonError);
     }
-    const result = await response.json();
-    return result.answer;
+
+    if (!response.ok) {
+      throw new Error(
+        result?.detail || `Máy chủ AI trả về lỗi HTTP ${response.status}.`
+      );
+    }
+    if (!result.answer) {
+      throw new Error("AI không trả về nội dung trả lời.");
+    }
+
+    return {
+      ok: true,
+      answer: result.answer,
+      movieIds: result.movie_ids || [],
+      profileNotes: result.profile_notes || [],
+    };
   } catch (error) {
-    return error instanceof Error
-      ? error.message
-      : "Không thể kết nối với máy chủ AI. Hãy kiểm tra máy chủ rồi thử lại.";
+    console.error("Cinema AI error:", error);
+
+    const text =
+      error instanceof TypeError
+        ? "⚠️ Không thể kết nối tới máy chủ Cinema AI. Hãy kiểm tra bạn đã chạy main.py và đang truy cập qua http://localhost:8001."
+        : `⚠️ ${error.message || "Không thể kết nối với máy chủ AI."}`;
+
+    return { ok: false, answer: text, movieIds: [], profileNotes: [] };
   }
 }
 
-sendChatBtn.addEventListener("click", () => {
-  const question = chatInput.value.trim();
-  if (!question) return;
+let chatBusy = false;
 
+sendChatBtn.addEventListener("click", async () => {
+  const question = chatInput.value.trim();
+  if (!question || chatBusy) return;
+
+  chatBusy = true;
+  chatInput.value = "";
   addMessage(question, "user");
 
-  const mentionedMovie = detectMovieFromQuery(question);
-  if (mentionedMovie) {
-    conversationMovieId = mentionedMovie.id;
-    currentIndex = movies.findIndex((item) => item.id === mentionedMovie.id);
-    renderFeaturedMovie();
-    renderMovieGrid();
-  }
-
-  const movie = movies.find((item) => item.id === conversationMovieId) || movies[currentIndex];
+  const movie =
+    movies.find((item) => item.id === conversationMovieId) ||
+    movies[currentIndex];
   const history = conversationHistory.slice(-10);
   conversationHistory.push({ role: "user", text: question });
-  setTimeout(() => {
-    askAi(question, movie, history).then((answer) => {
-      conversationHistory.push({ role: "assistant", text: answer });
-      addAssistantMessage(answer);
-    });
-  }, 250);
 
-  chatInput.value = "";
-});
+  const typing = addMessage("…", "bot typing");
+  const result = await askAi(question, movie, history);
+  typing.remove();
 
-chatInput.addEventListener("keydown", (event) => {
-  if (event.key === "Enter") {
-    sendChatBtn.click();
+  addAssistantMessage(result.answer, result.movieIds);
+
+  if (result.ok) {
+    conversationHistory.push({ role: "assistant", text: result.answer });
+    saveProfile(result.profileNotes);
+    if (result.movieIds.length) selectMovieById(result.movieIds[0]);
+  } else {
+    conversationHistory.pop();
   }
+
+  chatBusy = false;
 });
+
+
+chatInput.addEventListener(
+  "keydown",
+  (event) => {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      sendChatBtn.click();
+    }
+  }
+);
 
 renderFeaturedMovie();
 renderMovieGrid();
